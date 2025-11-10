@@ -2,6 +2,7 @@
 {
     internal class Boat : Vehicle
     {
+        //default värden för båtar
         public Boat()
         {
             HorsePower = 100;
@@ -12,8 +13,11 @@
             Worth = 300000000;
             TypeOfVehicle = "Båt";
         }
+
+        //property med defaultvärde använder motor
         public string Sails { get; set; } = "Using motor";
 
+        //metod för att byta till segel
         public void UseSails()
         {
             if (Sails == "Using motor")
@@ -23,6 +27,7 @@
             }
         }
 
+        //byta tillbaka till motor
         public void UseMotor()
         {
             if (Sails == "Using sails")
@@ -32,6 +37,7 @@
             }
         }
 
+        //override metoden från basklassen
         public override void StartEngine()
         {
             Console.WriteLine("Båten låter brrrrrrrrrrrr");
